@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Наушники Impulse Air",
+    "price": 12990,
+    "oldPrice": 15990,
+    "tag": "ХИТ",
+    "img": "assets/headphones.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Смарт-часы Impulse Watch",
+    "price": 8490,
+    "oldPrice": 9990,
+    "tag": "НОВИНКА",
+    "img": "assets/watch.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Фитнес-браслет Pulse Band",
+    "price": 2990,
+    "oldPrice": null,
+    "tag": null,
+    "img": "assets/band.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Умная колонка Wave Mini",
+    "price": 5490,
+    "oldPrice": null,
+    "tag": "ХИТ",
+    "img": "assets/speaker.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Пауэрбанк Voltage 20000",
+    "price": 3490,
+    "oldPrice": 4100,
+    "tag": "−15%",
+    "img": "assets/powerbank.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Кабель USB-C Momentum",
+    "price": 990,
+    "oldPrice": null,
+    "tag": null,
+    "img": "assets/cable.jpg"
+  }
+]
